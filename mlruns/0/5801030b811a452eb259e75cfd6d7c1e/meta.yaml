@@ -1,0 +1,14 @@
+artifact_uri: file:///c:/Users/sarve/Downloads/medical_insurance_prediction/mlruns/0/5801030b811a452eb259e75cfd6d7c1e/artifacts
+end_time: 1755769593212
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 5801030b811a452eb259e75cfd6d7c1e
+run_name: amazing-vole-3
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1755769584171
+status: 3
+tags: []
+user_id: sarve

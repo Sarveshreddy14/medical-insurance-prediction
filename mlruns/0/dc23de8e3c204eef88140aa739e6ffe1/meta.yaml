@@ -1,0 +1,14 @@
+artifact_uri: file:///c:/Users/sarve/Downloads/medical_insurance_prediction/mlruns/0/dc23de8e3c204eef88140aa739e6ffe1/artifacts
+end_time: 1755770598194
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: dc23de8e3c204eef88140aa739e6ffe1
+run_name: LinearRegression
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1755770593590
+status: 3
+tags: []
+user_id: sarve

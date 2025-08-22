@@ -1,0 +1,14 @@
+artifact_uri: file:///c:/Users/sarve/Downloads/medical_insurance_prediction/mlruns/0/d8301ff978d54d27a54aa6d4192893d7/artifacts
+end_time: 1755770617812
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: d8301ff978d54d27a54aa6d4192893d7
+run_name: XGBoost
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1755770613239
+status: 3
+tags: []
+user_id: sarve

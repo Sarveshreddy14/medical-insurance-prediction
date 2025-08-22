@@ -1,0 +1,10 @@
+artifact_location: file:///c:/Users/sarve/Downloads/medical_insurance_prediction/mlruns/0/models/m-bbd2a1398c334f5bbdec4ccaac764fa3/artifacts
+creation_timestamp: 1755770593748
+experiment_id: '0'
+last_updated_timestamp: 1755770598179
+model_id: m-bbd2a1398c334f5bbdec4ccaac764fa3
+model_type: null
+name: LinearRegression_insurance_model
+source_run_id: dc23de8e3c204eef88140aa739e6ffe1
+status: 2
+status_message: null

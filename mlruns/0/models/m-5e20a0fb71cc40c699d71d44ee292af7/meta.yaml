@@ -1,0 +1,10 @@
+artifact_location: file:///c:/Users/sarve/Downloads/medical_insurance_prediction/mlruns/0/models/m-5e20a0fb71cc40c699d71d44ee292af7/artifacts
+creation_timestamp: 1755770605790
+experiment_id: '0'
+last_updated_timestamp: 1755770608958
+model_id: m-5e20a0fb71cc40c699d71d44ee292af7
+model_type: null
+name: RandomForest_insurance_model
+source_run_id: 2f0bb850761b4f27af8acb9ec39229bd
+status: 2
+status_message: null

@@ -1,0 +1,6 @@
+destination_id: m-c7350192afc94f3187c01c2caa1c80d1
+destination_type: MODEL_OUTPUT
+source_id: m-c7350192afc94f3187c01c2caa1c80d1
+source_type: RUN_OUTPUT
+step: 0
+tags: {}

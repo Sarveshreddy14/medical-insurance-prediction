@@ -1,0 +1,10 @@
+artifact_location: file:///c:/Users/sarve/Downloads/medical_insurance_prediction/mlruns/0/models/m-20c9ee9ae68740fbbc482a1413c313e8/artifacts
+creation_timestamp: 1755769585380
+experiment_id: '0'
+last_updated_timestamp: 1755769593198
+model_id: m-20c9ee9ae68740fbbc482a1413c313e8
+model_type: null
+name: insurance_model
+source_run_id: 5801030b811a452eb259e75cfd6d7c1e
+status: 2
+status_message: null

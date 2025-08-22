@@ -1,0 +1,10 @@
+artifact_location: file:///c:/Users/sarve/Downloads/medical_insurance_prediction/mlruns/0/models/m-d7f2535f51d1471cbff0b4a4bfdecf18/artifacts
+creation_timestamp: 1755770601362
+experiment_id: '0'
+last_updated_timestamp: 1755770604360
+model_id: m-d7f2535f51d1471cbff0b4a4bfdecf18
+model_type: null
+name: Lasso_insurance_model
+source_run_id: 919fee89505f4b0a844c166d10b5dde4
+status: 2
+status_message: null

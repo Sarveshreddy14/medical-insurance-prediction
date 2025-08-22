@@ -1,0 +1,10 @@
+artifact_location: file:///c:/Users/sarve/Downloads/medical_insurance_prediction/mlruns/0/models/m-fd86b07ff77f453cb18d12617df72764/artifacts
+creation_timestamp: 1755770609545
+experiment_id: '0'
+last_updated_timestamp: 1755770613217
+model_id: m-fd86b07ff77f453cb18d12617df72764
+model_type: null
+name: GradientBoosting_insurance_model
+source_run_id: 8769ed6ad8bc4002ba461f88f2ee602a
+status: 2
+status_message: null

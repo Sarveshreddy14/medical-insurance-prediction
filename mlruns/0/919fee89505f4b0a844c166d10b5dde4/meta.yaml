@@ -1,0 +1,14 @@
+artifact_uri: file:///c:/Users/sarve/Downloads/medical_insurance_prediction/mlruns/0/919fee89505f4b0a844c166d10b5dde4/artifacts
+end_time: 1755770604370
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 919fee89505f4b0a844c166d10b5dde4
+run_name: Lasso
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1755770601251
+status: 3
+tags: []
+user_id: sarve

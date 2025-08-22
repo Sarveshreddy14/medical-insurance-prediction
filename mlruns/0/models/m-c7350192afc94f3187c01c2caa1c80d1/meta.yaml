@@ -1,0 +1,10 @@
+artifact_location: file:///c:/Users/sarve/Downloads/medical_insurance_prediction/mlruns/0/models/m-c7350192afc94f3187c01c2caa1c80d1/artifacts
+creation_timestamp: 1755770598293
+experiment_id: '0'
+last_updated_timestamp: 1755770601234
+model_id: m-c7350192afc94f3187c01c2caa1c80d1
+model_type: null
+name: Ridge_insurance_model
+source_run_id: 15761aaf31884849bcda05b1729f563c
+status: 2
+status_message: null

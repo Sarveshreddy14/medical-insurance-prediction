@@ -1,0 +1,14 @@
+artifact_uri: file:///c:/Users/sarve/Downloads/medical_insurance_prediction/mlruns/0/8769ed6ad8bc4002ba461f88f2ee602a/artifacts
+end_time: 1755770613230
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 8769ed6ad8bc4002ba461f88f2ee602a
+run_name: GradientBoosting
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1755770608978
+status: 3
+tags: []
+user_id: sarve

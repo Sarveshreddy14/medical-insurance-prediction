@@ -1,0 +1,39 @@
+artifact_path: file:///c:/Users/sarve/Downloads/medical_insurance_prediction/mlruns/0/models/m-20c9ee9ae68740fbbc482a1413c313e8/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.11.5
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.7.1
+is_signature_from_type_hint: false
+mlflow_version: 3.3.1
+model_id: m-20c9ee9ae68740fbbc482a1413c313e8
+model_size_bytes: 29328609
+model_uuid: m-20c9ee9ae68740fbbc482a1413c313e8
+prompts: null
+run_id: 5801030b811a452eb259e75cfd6d7c1e
+saved_input_example_info:
+  artifact_path: input_example.json
+  pandas_orient: split
+  serving_input_path: serving_input_example.json
+  type: dataframe
+signature:
+  inputs: '[{"type": "long", "name": "age", "required": true}, {"type": "string",
+    "name": "sex", "required": true}, {"type": "double", "name": "bmi", "required":
+    true}, {"type": "long", "name": "children", "required": true}, {"type": "string",
+    "name": "smoker", "required": true}, {"type": "string", "name": "region", "required":
+    true}, {"type": "string", "name": "bmi_class", "required": true}, {"type": "long",
+    "name": "age_x_smoker", "required": true}, {"type": "double", "name": "bmi_x_smoker",
+    "required": true}]'
+  outputs: '[{"type": "double", "required": true}]'
+  params: null
+type_hint_from_example: false
+utc_time_created: '2025-08-21 09:46:25.403338'

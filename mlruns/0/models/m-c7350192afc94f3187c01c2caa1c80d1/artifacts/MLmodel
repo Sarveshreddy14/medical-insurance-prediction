@@ -1,0 +1,22 @@
+artifact_path: file:///c:/Users/sarve/Downloads/medical_insurance_prediction/mlruns/0/models/m-c7350192afc94f3187c01c2caa1c80d1/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.11.5
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.7.1
+mlflow_version: 3.3.1
+model_id: m-c7350192afc94f3187c01c2caa1c80d1
+model_size_bytes: 2638
+model_uuid: m-c7350192afc94f3187c01c2caa1c80d1
+prompts: null
+run_id: 15761aaf31884849bcda05b1729f563c
+utc_time_created: '2025-08-21 10:03:18.331915'
